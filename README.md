@@ -10,7 +10,7 @@
 
 <div align="center">
  
- 🔭 I’m currently working on **Autonomous Navigation and Mapping Project**
+ 🔭 I’m currently working on **Fleet Management and Autonomous Navigation Project**
  
  🌱 I’m currently learning **Micro Ros, Rviz, and SLAM**
 
